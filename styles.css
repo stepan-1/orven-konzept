@@ -14,6 +14,7 @@
   --sans: "Manrope", "Segoe UI", sans-serif;
   --header: 118px;
   --hero-chrome: 151px;
+  --site-gutter: max(20px, calc((100vw - min(1240px, 100vw - 40px)) / 2));
 }
 
 * { box-sizing: border-box; }
@@ -416,7 +417,16 @@ button { cursor: pointer; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 56px 64px;
+  padding-block: 56px;
+  padding-inline: clamp(32px, 5vw, 72px);
+}
+.split.reverse .split-copy {
+  padding-left: var(--site-gutter);
+  padding-right: clamp(32px, 5vw, 72px);
+}
+.split:not(.reverse) .split-copy {
+  padding-left: clamp(32px, 5vw, 72px);
+  padding-right: var(--site-gutter);
 }
 .split h2 { font-size: clamp(34px, 4vw, 52px); margin: 0 0 12px; }
 .split p { color: var(--ink-soft); margin: 0 0 22px; max-width: 42ch; }
@@ -760,7 +770,11 @@ button { cursor: pointer; }
   .trust-grid, .reasons, .footer-grid, .grid { grid-template-columns: 1fr 1fr; }
   .bento, .split, .product, .wide-row { grid-template-columns: 1fr; }
   .bento { grid-template-rows: none; }
-  .split-copy { padding: 32px 22px 40px; }
+  .split.reverse .split-copy,
+  .split:not(.reverse) .split-copy {
+    padding-block: 32px 40px;
+    padding-inline: var(--site-gutter);
+  }
   .hero-copy {
     width: min(1240px, calc(100% - 40px));
     margin: 0 auto 36px;
@@ -780,6 +794,7 @@ button { cursor: pointer; }
   .trust-grid article:last-child { border-bottom: 0; }
   .legal { flex-direction: column; }
   .topbar-inner, .wrap, .header-inner { width: min(1240px, calc(100% - 28px)); }
+  :root { --site-gutter: max(14px, calc((100vw - min(1240px, 100vw - 28px)) / 2)); }
   .topbar-long { display: none; }
   .topbar-short { display: block; }
   .topbar-inner { min-height: 34px; }
