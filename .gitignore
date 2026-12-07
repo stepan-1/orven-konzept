@@ -1,0 +1,20 @@
+# Dependencies and tooling
+node_modules/
+package-lock.json
+package.json
+
+# Local dev / screenshots
+_shots/
+*.bat
+_*.py
+_*.js
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
