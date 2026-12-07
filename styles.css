@@ -315,14 +315,12 @@ button { cursor: pointer; }
 .trust-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border: 1px solid var(--line);
   border-radius: 14px;
   overflow: hidden;
   background: var(--white);
 }
 .trust-grid article {
   padding: 22px 26px;
-  border-right: 1px solid var(--line);
 }
 .trust-grid article:last-child { border-right: 0; }
 .trust strong { display: block; font-size: 14.5px; margin-bottom: 4px; }
