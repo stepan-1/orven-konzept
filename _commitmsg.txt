@@ -1,0 +1,4 @@
+Convert photos to WebP and add lazy loading
+
+Replace JPG assets with WebP in markup. Lazy-load images
+except the home hero and product gallery stage (LCP).
